@@ -180,14 +180,14 @@ export default function VisitForm({ lead, checkInTime, onClose, onSaved }) {
               <input value={form.senderName}
                 onChange={(e) => update("senderName", e.target.value)}
                 placeholder="your Name"
-                className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                className="w-full  text-gray-800 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
             </div>
             <div>
               <label className="text-xs font-medium text-gray-600 mb-1 block">Prospect Name *</label>
               <input value={form.prospectName}
                 onChange={(e) => update("prospectName", e.target.value)}
                 placeholder="Client Name"
-                className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                className="w-full text-gray-800 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
             </div>
           </div>
 
@@ -196,7 +196,7 @@ export default function VisitForm({ lead, checkInTime, onClose, onSaved }) {
             <input value={form.companyName}
               onChange={(e) => update("companyName", e.target.value)}
               placeholder="Company Name"
-              className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              className="w-full text-gray-800 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
           </div>
 
           <div>
@@ -204,7 +204,7 @@ export default function VisitForm({ lead, checkInTime, onClose, onSaved }) {
             <input value={form.prospectAddress}
               onChange={(e) => update("prospectAddress", e.target.value)}
               placeholder="Address"
-              className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              className="w-full text-gray-800 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
           </div>
 
           <div className="grid grid-cols-2 gap-3">
@@ -213,14 +213,14 @@ export default function VisitForm({ lead, checkInTime, onClose, onSaved }) {
               <input value={form.contactNo} type="tel"
                 onChange={(e) => update("contactNo", e.target.value)}
                 placeholder="9876543210"
-                className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                className="w-full text-gray-800 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
             </div>
             <div>
               <label className="text-xs font-medium text-gray-600 mb-1 block">Alternate Contact</label>
               <input value={form.alternateContact} type="tel"
                 onChange={(e) => update("alternateContact", e.target.value)}
                 placeholder="9876543211"
-                className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                className="w-full text-gray-800 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
             </div>
           </div>
 
@@ -267,7 +267,7 @@ export default function VisitForm({ lead, checkInTime, onClose, onSaved }) {
                   value={project.name}
                   onChange={(e) => updateProject(project.id, "name", e.target.value)}
                   placeholder="Project Name"
-                  className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white" />
+                  className="w-full text-gray-800 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white" />
               </div>
 
               <div className="grid grid-cols-2 gap-2">
@@ -291,7 +291,7 @@ export default function VisitForm({ lead, checkInTime, onClose, onSaved }) {
                   <select
                     value={project.type}
                     onChange={(e) => updateProject(project.id, "type", e.target.value)}
-                    className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white">
+                    className="w-full border text-gray-800 border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white">
                     <option value="">Select Type</option>
                     {PROJECT_TYPES.map(t => (
                       <option key={t} value={t}>{t}</option>
@@ -307,7 +307,7 @@ export default function VisitForm({ lead, checkInTime, onClose, onSaved }) {
                   <select
                     value={project.status}
                     onChange={(e) => updateProject(project.id, "status", e.target.value)}
-                    className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white">
+                    className="w-full text-gray-800 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white">
                     {PROJECT_STATUS.map(s => (
                       <option key={s} value={s}>{s}</option>
                     ))}
@@ -321,7 +321,7 @@ export default function VisitForm({ lead, checkInTime, onClose, onSaved }) {
                     value={project.budget}
                     onChange={(e) => updateProject(project.id, "budget", e.target.value)}
                     placeholder="e.g. 50 Lac"
-                    className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white" />
+                    className="w-full text-gray-800 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white" />
                 </div>
               </div>
             </div>
@@ -400,7 +400,7 @@ export default function VisitForm({ lead, checkInTime, onClose, onSaved }) {
             <textarea rows={3} value={form.notes}
               onChange={(e) => update("notes", e.target.value)}
               placeholder="What was discussed with the client...."
-              className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              className="w-full text-gray-800 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
           </div>
 
           {/* Image Upload */}
@@ -423,18 +423,18 @@ export default function VisitForm({ lead, checkInTime, onClose, onSaved }) {
             </label>
             <input type="date" value={form.followUpDate}
               onChange={(e) => update("followUpDate", e.target.value)}
-              className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              className="w-full text-gray-800 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
           </div>
 
           {/* Buttons */}
           <div className="flex gap-3">
             <button onClick={() => setStep(2)}
               className="flex-1 bg-gray-100 text-gray-700 py-3 rounded-xl font-bold hover:bg-gray-200 transition">
-              ← Wapas
+              ← previous
             </button>
             <button onClick={handleSubmit} disabled={saving}
               className="flex-1 bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700 transition disabled:opacity-50">
-              {saving ? "Save ho raha hai..." : saved ? "✅ Saved!" : "💾 Save Visit"}
+              {saving ? "its saving..." : saved ? "✅ Saved!" : "💾 Save Visit"}
             </button>
           </div>
         </div>
